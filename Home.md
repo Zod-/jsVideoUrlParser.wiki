@@ -11,3 +11,4 @@ For general information see the [main readme](https://github.com/Zod-/jsVideoUrl
 * [[Canal+|Canal+]]
 * [[Wistia|Wistia]]
 * [[SoundCloud|SoundCloud]]
+* [[TeacherTube|TeacherTube]]
