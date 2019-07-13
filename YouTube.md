@@ -22,6 +22,7 @@
 
 #### Special parameters:
 * `'name'`: Sometimes you get the name of a channel instead of the `'id'`.
+* `'list'`: Playlist id.
 * `'params.start'`: The number where the video should begin in seconds.
 * `'params.imageQuality'`: Custom parameter for generating different qualities of thumbnail urls.
   * `'0', '1', '2', '3', 'default', 'hqdefault'(default), 'mqdefault', 'sddefault', 'maxresdefault'`

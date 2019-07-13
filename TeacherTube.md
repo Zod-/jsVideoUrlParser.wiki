@@ -22,7 +22,7 @@
 | **group** | ✓  | X  |
 
 #### Special parameters:
-* `'params.list'`: Playlist id of videos in a channel.
+* `'list'`: Playlist id.
 
 #### Parsing Examples:
 ```javascript
