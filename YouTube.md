@@ -1,5 +1,3 @@
-# YouTube
-
 #### Supported media types:
 * `'video'`: Regular videos which can also be livestreams.
 * `'playlist'`: YouTube playlist.
