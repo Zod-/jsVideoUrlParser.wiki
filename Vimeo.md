@@ -1,4 +1,3 @@
-
 #### Supported media types:
 * `'video'`: Regular videos
 

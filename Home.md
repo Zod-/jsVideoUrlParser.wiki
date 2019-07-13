@@ -2,4 +2,12 @@ For general information see the [main readme](https://github.com/Zod-/jsVideoUrl
 
 ### Providers
 * [[YouTube|YouTube]]
-
+* [[Vimeo|Vimeo]]
+* [[Twitch|Twitch]]
+* [[Twitch|Twitch]]
+* [[Dailymotion|Dailymotion]]
+* [[Coub|Coub]]
+* [[Youku|Youku]]
+* [[Canal+|Canal+]]
+* [[Wistia|Wistia]]
+* [[SoundCloud|SoundCloud]]
